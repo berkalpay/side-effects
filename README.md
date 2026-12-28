@@ -1,5 +1,3 @@
-# se_benchmark
-
 This repository contains code that implements and benchmarks side effect prediction models as used in the article ["Evaluating molecular fingerprint-based models of drug side effects against a statistical control"](https://doi.org/10.1016/j.drudis.2022.103364).
 
 Software dependencies include Python, R, and MATLAB, as well as libraries for each one. The required libraries are specified in the Python and R code. The Statistics and Machine Learning Toolbox is required for MATLAB. ```Rscript``` and ```matlab``` must be in your PATH; ```python3``` is used in [main.sh](main.sh) but this script can be easily modified to use ```python``` instead. Our code ran successfully with Python 3.8.10, R 4.2.0, and MATLAB R2022a.
